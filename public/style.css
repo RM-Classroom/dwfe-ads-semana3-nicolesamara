@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #efc3cc;
+}
+
+.container {
+    display: flex;
+    width: 900px;
+    margin: 20px auto;
+    background-color: rgb(255, 254, 254);
+}
+
+/* LADO ESQUERDO */
+.lado-esquerdo {
+    width: 30%;
+    background-color: #f0dfdf;
+    padding: 20px;
+    text-align: center;
+}
+
+.lado-esquerdo img {
+    width: 150px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* LADO DIREITO */
+.lado-direito {
+    width: 70%;
+    padding: 20px;
+}
+
+/* TOPO */
+.topo {
+    background-color: #e6d3c3;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* TEXTOS */
+h1 {
+    margin: 0;
+}
+
+h2 {
+    margin-top: 20px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+h3 {
+    margin-top: 15px;
+}
+
+ul {
+    padding-left: 20px;
+}
